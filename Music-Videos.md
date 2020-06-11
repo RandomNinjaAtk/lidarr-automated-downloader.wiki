@@ -18,6 +18,9 @@ Musicbrainz (https://musicbrainz.org) is a community managed database, while not
 #### Q: Why should I spend time updating Musicbrainz?
 Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music Videos. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with Videos and User2 does the same thing for their favorite artist. Now both users can download music videos for both artists as a result of both putting in a little effort.
 
+#### Q: Why does it seem slow to process artists for music videos?
+Musicbrainz is limited to 1 api query per second. So depending how many api requests are needed, it can take considerable time. The only way to speed this up is to use a mirror and in that case, you can increase the ratelimit to a desired setting. Linuxserver.io conviently provide a dockerized Musicbrainz mirror that you can self host for this purpose, for more info: https://hub.docker.com/r/linuxserver/musicbrainz/
+
 ## TOOLS:
 #### Adding Music Videos from YouTube the easy way:
 1. Install Tampermonkey browser extension (https://www.tampermonkey.net/)
