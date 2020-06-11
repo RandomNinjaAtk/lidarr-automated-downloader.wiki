@@ -9,7 +9,7 @@ Download Music Videos Automatically using "youtube-dl" for use with Plex/Kodi/Em
 The script connects to "https://musicbrainz.org" or a mirror (if configured) and pulls every recording for an artist based on artists stored in Lidarr. It then cuts the list down to only Video recordings, then it searches each Video recording for a URL to an online source. Lastly, it then sends that URL to youtube-dl to attempt to download.
 
 #### Q: How are videos named?
-The naming convention matches Plex/Kodi/Emby/Jellyfin naming standards, ie:
+The naming convention matches Plex/Kodi/Emby/Jellyfin naming standards, ie: <br />
 Artist Name - Title (disambiguation).mkv
 
 #### Q: Their is a lot of Music videos available online (youtube), yet the script cannot find them, what can I do?
