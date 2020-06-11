@@ -18,3 +18,16 @@ Musicbrainz (https://musicbrainz.org) is a community managed database, while not
 #### Q: Why should I spend time updating Musicbrainz?
 Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music Videos. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with Videos and User2 does the same thing for their favorite artist. Now both users can download music videos for both artists as a result of both putting in a little effort.
 
+## TOOLS:
+#### Adding Music Videos from YouTube the easy way:
+1. Install Tampermonkey browser extension (https://www.tampermonkey.net/)
+1. Add the following script to Tampermonkey (Youtube Importer): https://bitbucket.org/Freso/nikki-userscripts/src/master/youtube-importer/
+1. Navigate to the Music Video on youtube and use the "Add to Musicbrainz" button to start the process
+1. Follow the steps on the Musicbrainz site to finish adding the video. Please correct the title and disambiguation appropriately and make sure you have the video checkbox selected, and "Enter Edit"<br><br> **Example:**<br>
+**source link**: https://www.youtube.com/watch?v=ScNNfyq3d_w<br>
+**Musicbrainz Page**:<br>
+![](https://github.com/RandomNinjaAtk/Scripts/blob/master/images/mbrainz_video.png)
+
+
+
+
