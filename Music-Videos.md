@@ -1,1 +1,20 @@
 Information on Music Video Support
+
+## Feature:
+Download Music Videos Automatically using "youtube-dl" for use with Plex/Kodi/Emby/Jellyfin
+
+## Q&A:
+
+#### Q: How are videos found?
+The script connects to "https://musicbrainz.org" or a mirror (if configured) and pulls every recording for an artist based on artists stored in Lidarr. It then cuts the list down to only Video recordings, then it searches each Video recording for a URL to an online source. Lastly it then sends that URL to youtube-dl to attempt to download.
+
+#### Q: How are videos named?
+The naming convention matches Plex/Kodi/Emby/Jellyfin naming standards, ie:
+Artist Name - Title (disambiguation).mkv
+
+#### Q: Their is a lot of Music videos available on youtube, yet the script cannot find them, what can I do?
+Musicbrainz (https://musicbrainz.org) is a community managed database, while not perfect, it empowers users to be able to add/update/enchance it. Adding the music video (with url) to the relevant artist on Musicbrainz, will enable the script to automatically download the requested video.
+
+#### Q: Why should I spend time updating Musicbrainz?
+Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music Videos. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with Videos and User2 does the same thing for their favorite artist. Now both users can download music videos for both artists as a result of both putting in a little effort.
+
