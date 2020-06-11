@@ -24,6 +24,9 @@ Musicbrainz is limited to 1 api query per second. So depending how many api requ
 #### Q: How do I import the Music Videos into Plex:
 See "Configure Local Media Assets Agent" on this page: https://support.plex.tv/articles/205568377-adding-local-artist-and-music-videos/
 
+#### Q: How do I import the Music Videos into kodi:
+For information on Kodi, see here: https://kodi.wiki/view/Music_videos
+
 ## TOOLS:
 #### Adding Music Videos from YouTube the easy way:
 1. Install Tampermonkey browser extension (https://www.tampermonkey.net/)
