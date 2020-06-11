@@ -12,7 +12,7 @@ The script connects to "https://musicbrainz.org" or a mirror (if configured) and
 The naming convention matches Plex/Kodi/Emby/Jellyfin naming standards, ie:
 Artist Name - Title (disambiguation).mkv
 
-#### Q: Their is a lot of Music videos available on youtube, yet the script cannot find them, what can I do?
+#### Q: Their is a lot of Music videos available online (youtube), yet the script cannot find them, what can I do?
 Musicbrainz (https://musicbrainz.org) is a community managed database, while not perfect, it empowers users to be able to add/update/enchance it. Adding the music video (with url) to the relevant artist on Musicbrainz, will enable the script to automatically download the requested video.
 
 #### Q: Why should I spend time updating Musicbrainz?
