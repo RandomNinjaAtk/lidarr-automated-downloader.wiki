@@ -21,6 +21,9 @@ Updating Musicbrainz means you are helping the world! If everyone in the communi
 #### Q: Why does it seem slow to process artists for music videos?
 Musicbrainz is limited to 1 api query per second. So depending how many api requests are needed, it can take considerable time. The only way to speed this up is to use a mirror and in that case, you can increase the ratelimit to a desired setting. Linuxserver.io conviently provide a dockerized Musicbrainz mirror that you can self host for this purpose, for more info: https://hub.docker.com/r/linuxserver/musicbrainz/
 
+#### Q: How do I import the Music Videos into Plex:
+See "Configure Local Media Assets Agent" on this page: https://support.plex.tv/articles/205568377-adding-local-artist-and-music-videos/
+
 ## TOOLS:
 #### Adding Music Videos from YouTube the easy way:
 1. Install Tampermonkey browser extension (https://www.tampermonkey.net/)
