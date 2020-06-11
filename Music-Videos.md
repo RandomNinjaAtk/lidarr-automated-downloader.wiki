@@ -13,7 +13,7 @@ The naming convention matches Plex/Kodi/Emby/Jellyfin naming standards, ie: <br 
 Artist Name - Title (disambiguation).mkv
 
 #### Q: Their is a lot of Music videos available online (youtube), yet the script cannot find them, what can I do?
-Musicbrainz (https://musicbrainz.org) is a community managed database, while not perfect, it empowers users to be able to add/update/enchance it. Adding the music video (with url) to the relevant artist on Musicbrainz, will enable the script to automatically download the requested video.
+Musicbrainz (https://musicbrainz.org) is a community managed database, while not perfect, it empowers users to be able to add/update/enchance it. Adding the music video (with url) to the relevant artist on Musicbrainz, will enable the script to automatically download the requested video. Best way to add, use [Tools!](https://github.com/RandomNinjaAtk/lidarr-automated-downloader/wiki/Music-Videos#tools)
 
 #### Q: Why should I spend time updating Musicbrainz?
 Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music Videos. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with Videos and User2 does the same thing for their favorite artist. Now both users can download music videos for both artists as a result of both putting in a little effort.
