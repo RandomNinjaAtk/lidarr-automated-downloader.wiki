@@ -30,7 +30,7 @@ For information on Kodi, see here: https://kodi.wiki/view/Music_videos
 ## TOOLS:
 #### Adding Music Videos from YouTube the easy way:
 1. Install Tampermonkey browser extension (https://www.tampermonkey.net/)
-1. Add the following script to Tampermonkey (Youtube Importer): https://bitbucket.org/Freso/nikki-userscripts/src/master/youtube-importer/
+1. Add the following script to Tampermonkey (Youtube Importer): [Quick Install Link](https://bitbucket.org/Freso/nikki-userscripts/raw/2bafb61929ed2a4296029e7311bad8f357f44245/youtube-importer/youtube-importer.user.js) ([Source Repo Link](https://bitbucket.org/Freso/nikki-userscripts/src/master/youtube-importer/))
 1. Navigate to the Music Video on youtube and use the "Add to Musicbrainz" button to start the process
 1. Follow the steps on the Musicbrainz site to finish adding the video. Please correct the title and disambiguation appropriately and make sure you have the video checkbox selected, and "Enter Edit"<br><br> **Example:**<br>
 **source link**: https://www.youtube.com/watch?v=ScNNfyq3d_w<br>
