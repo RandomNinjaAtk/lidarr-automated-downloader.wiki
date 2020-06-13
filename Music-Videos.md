@@ -3,6 +3,9 @@ Information on Music Video Support
 ## Feature:
 Download Music Videos Automatically using "youtube-dl" for use with Plex/Kodi/Emby/Jellyfin
 
+Plex Example:<br>
+![](https://raw.githubusercontent.com/RandomNinjaAtk/Scripts/master/images/plex-musicvideos.png)
+
 ## Q&A:
 
 #### Q: How are videos found?
